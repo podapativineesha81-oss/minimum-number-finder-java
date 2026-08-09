@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class MinimumNumberFinder {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of values: ");
+        int n = sc.nextInt();
+
+        System.out.print("Enter value 1: ");
+        double minimum = sc.nextDouble();
+
+        for (int i = 2; i <= n; i++) {
+            System.out.print("Enter value " + i + ": ");
+            double value = sc.nextDouble();
+
+            if (value < minimum) {
+                minimum = value;
+            }
+        }
+
+        System.out.println("Minimum Number: " + minimum);
+
+        sc.close();
+    }
+}
